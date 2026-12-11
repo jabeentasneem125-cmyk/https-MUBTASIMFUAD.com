@@ -1,0 +1,3692 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Mubtasim Fuad | HR, Admin &amp; Compliance Executive</title>
+  <meta
+    name="description"
+    content="Explore Mubtasim Fuad's professional portfolio, featuring HR management, administration, statutory compliance, recruitment, professional experience and education."
+  />
+  <meta
+    name="keywords"
+    content="Mubtasim Fuad, HR Executive Bangladesh, Admin and Compliance Executive, Human Resource Management, Statutory Compliance, Recruitment, Aman Plastic Industries, University of Dhaka EMBA"
+  />
+  <meta name="author" content="Mubtasim Fuad" />
+
+  <!-- Open Graph Metadata -->
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Mubtasim Fuad | HR, Admin &amp; Compliance Executive" />
+  <meta
+    property="og:description"
+    content="Explore Mubtasim Fuad's professional portfolio, featuring HR management, administration, statutory compliance, recruitment, professional experience and education."
+  />
+  <meta property="og:image" content="images/mubtasim-fuad.jpg" />
+
+  <!-- Typography (with clean system font fallbacks) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap"
+    rel="stylesheet"
+  />
+
+  <!-- Main Stylesheet -->
+   <Style>
+    /* ==========================================================================
+   Mubtasim Fuad — Executive Portfolio Stylesheet
+   Pure CSS3 | Mobile-First | Accessible | Print-Friendly
+   ========================================================================== */
+
+:root {
+  /* Core Palette */
+  --navy: #101d35;
+  --navy-light: #1a2c4e;
+  --navy-dark: #0a1324;
+  --gold: #c8a45d;
+  --gold-dark: #b08c45;
+  --gold-soft: rgba(200, 164, 93, 0.14);
+  --white: #ffffff;
+  --surface-muted: #f5f7fa;
+  --border-subtle: #e2e8f0;
+  --text-main: #1e293b;
+  --text-muted: #526075;
+  --text-on-dark: #e2e8f0;
+  --text-on-dark-muted: #a6b4c8;
+
+  /* Typography */
+  --font-heading: "Playfair Display", Georgia, "Times New Roman", serif;
+  --font-body: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+
+  /* Spacing & Layout */
+  --container-max: 1160px;
+  --nav-height: 76px;
+  --radius-sm: 6px;
+  --radius-md: 12px;
+  --radius-lg: 18px;
+
+  /* Shadows & Transitions */
+  --shadow-sm: 0 4px 14px rgba(16, 29, 53, 0.06);
+  --shadow-md: 0 12px 30px rgba(16, 29, 53, 0.1);
+  --shadow-lg: 0 20px 45px rgba(16, 29, 53, 0.18);
+  --transition: 0.28s cubic-bezier(0.25, 0.8, 0.25, 1);
+}
+
+/* ==================== RESET & BASE ==================== */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: calc(var(--nav-height) + 12px);
+  font-size: 16px;
+}
+
+body {
+  font-family: var(--font-body);
+  color: var(--text-main);
+  background-color: var(--white);
+  line-height: 1.65;
+  -webkit-font-smoothing: antialiased;
+}
+
+img {
+  max-width: 100%;
+  display: block;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+ul {
+  list-style: none;
+}
+
+:focus-visible {
+  outline: 2px solid var(--gold);
+  outline-offset: 3px;
+}
+
+/* Accessibility Skip Link */
+.skip-link {
+  position: absolute;
+  top: -100px;
+  left: 16px;
+  background: var(--gold);
+  color: var(--navy);
+  font-weight: 600;
+  padding: 10px 16px;
+  border-radius: var(--radius-sm);
+  z-index: 2000;
+  transition: top 0.2s ease;
+}
+
+.skip-link:focus {
+  top: 16px;
+}
+
+/* Container & Section Utility */
+.container {
+  width: min(92%, var(--container-max));
+  margin-inline: auto;
+}
+
+.section {
+  padding-block: 4.5rem;
+}
+
+.section-light {
+  background-color: var(--white);
+}
+
+.section-muted {
+  background-color: var(--surface-muted);
+}
+
+.section-navy {
+  background-color: var(--navy);
+  color: var(--white);
+}
+
+/* Section Headers */
+.section-header {
+  text-align: center;
+  max-width: 680px;
+  margin-inline: auto;
+  margin-bottom: 3rem;
+}
+
+.section-header-compact {
+  margin-bottom: 2rem;
+}
+
+.section-eyebrow {
+  display: inline-block;
+  font-size: 0.78rem;
+  font-weight: 700;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--gold-dark);
+  margin-bottom: 0.5rem;
+}
+
+.section-header-light .section-eyebrow {
+  color: var(--gold);
+}
+
+.section-title,
+.subsection-title {
+  font-family: var(--font-heading);
+  color: var(--navy);
+  line-height: 1.2;
+}
+
+.section-title {
+  font-size: clamp(1.85rem, 3.2vw, 2.5rem);
+}
+
+.subsection-title {
+  font-size: clamp(1.45rem, 2.5vw, 1.85rem);
+}
+
+.section-header-light .section-title {
+  color: var(--white);
+}
+
+.title-underline {
+  width: 58px;
+  height: 3px;
+  background-color: var(--gold);
+  margin: 0.9rem auto 0;
+  border-radius: 2px;
+}
+
+/* ==================== BUTTONS ==================== */
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.55rem;
+  font-family: var(--font-body);
+  font-size: 0.92rem;
+  font-weight: 600;
+  letter-spacing: 0.02em;
+  padding: 0.82rem 1.55rem;
+  border-radius: var(--radius-sm);
+  border: 1.5px solid transparent;
+  cursor: pointer;
+  transition: background-color var(--transition), color var(--transition),
+    border-color var(--transition), transform var(--transition), box-shadow var(--transition);
+}
+
+.btn-sm {
+  padding: 0.55rem 1.1rem;
+  font-size: 0.84rem;
+}
+
+.btn-full {
+  width: 100%;
+}
+
+.btn-gold {
+  background-color: var(--gold);
+  color: var(--navy);
+  border-color: var(--gold);
+}
+
+.btn-gold:hover {
+  background-color: var(--gold-dark);
+  border-color: var(--gold-dark);
+  transform: translateY(-2px);
+  box-shadow: 0 8px 20px rgba(200, 164, 93, 0.28);
+}
+
+.btn-outline-light {
+  background-color: transparent;
+  color: var(--white);
+  border-color: rgba(255, 255, 255, 0.45);
+}
+
+.btn-outline-light:hover {
+  border-color: var(--gold);
+  color: var(--gold);
+  transform: translateY(-2px);
+}
+
+.btn-icon {
+  width: 18px;
+  height: 18px;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 2;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+/* ==================== NAVIGATION BAR ==================== */
+.site-header {
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  background-color: rgba(16, 29, 53, 0.97);
+  border-bottom: 1px solid rgba(200, 164, 93, 0.22);
+  backdrop-filter: blur(8px);
+}
+
+.nav-container {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  min-height: var(--nav-height);
+  position: relative;
+}
+
+.brand-logo {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.7rem;
+  color: var(--white);
+}
+
+.brand-monogram {
+  display: grid;
+  place-items: center;
+  width: 36px;
+  height: 36px;
+  border: 1.5px solid var(--gold);
+  border-radius: var(--radius-sm);
+  font-family: var(--font-heading);
+  font-size: 0.95rem;
+  font-weight: 700;
+  color: var(--gold);
+  letter-spacing: 0.04em;
+}
+
+.brand-text {
+  font-weight: 700;
+  font-size: 0.96rem;
+  letter-spacing: 0.12em;
+}
+
+/* CSS-Only Mobile Menu Controls */
+.nav-toggle {
+  position: absolute;
+  opacity: 0;
+  pointer-events: none;
+}
+
+.nav-toggle-label {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  width: 28px;
+  height: 20px;
+  cursor: pointer;
+}
+
+.nav-toggle-label span {
+  display: block;
+  height: 2px;
+  width: 100%;
+  background-color: var(--white);
+  border-radius: 2px;
+  transition: transform 0.25s ease, opacity 0.25s ease;
+}
+
+.primary-nav {
+  position: absolute;
+  top: var(--nav-height);
+  left: -4.5%;
+  right: -4.5%;
+  background-color: var(--navy);
+  border-bottom: 1px solid rgba(200, 164, 93, 0.25);
+  max-height: 0;
+  overflow: hidden;
+  transition: max-height 0.35s ease;
+}
+
+.nav-list {
+  display: flex;
+  flex-direction: column;
+  padding: 0.75rem 1.5rem 1.4rem;
+  gap: 0.25rem;
+}
+
+.nav-link {
+  display: block;
+  padding: 0.65rem 0;
+  font-size: 0.92rem;
+  font-weight: 500;
+  color: var(--text-on-dark);
+  transition: color var(--transition);
+}
+
+.nav-link:hover {
+  color: var(--gold);
+}
+
+.nav-cta-item {
+  margin-top: 0.6rem;
+}
+
+/* Checked State for Mobile Nav */
+.nav-toggle:checked ~ .primary-nav {
+  max-height: 540px;
+}
+
+.nav-toggle:checked + .nav-toggle-label span:nth-child(1) {
+  transform: translateY(9px) rotate(45deg);
+}
+
+.nav-toggle:checked + .nav-toggle-label span:nth-child(2) {
+  opacity: 0;
+}
+
+.nav-toggle:checked + .nav-toggle-label span:nth-child(3) {
+  transform: translateY(-9px) rotate(-45deg);
+}
+
+/* ==================== HERO SECTION ==================== */
+.hero-section {
+  background-color: var(--navy);
+  color: var(--white);
+  padding-block: 4rem 4.75rem;
+  position: relative;
+  overflow: hidden;
+}
+
+.hero-section::after {
+  content: "";
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  height: 4px;
+  background-color: var(--gold);
+}
+
+.hero-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 3rem;
+  align-items: center;
+}
+
+.hero-content {
+  animation: fadeUp 0.75s ease both;
+}
+
+.hero-eyebrow {
+  font-size: 0.82rem;
+  font-weight: 700;
+  letter-spacing: 0.22em;
+  color: var(--gold);
+  margin-bottom: 0.65rem;
+}
+
+.hero-name {
+  font-family: var(--font-heading);
+  font-size: clamp(2.35rem, 5vw, 3.65rem);
+  font-weight: 700;
+  line-height: 1.1;
+  letter-spacing: 0.02em;
+  margin-bottom: 0.75rem;
+}
+
+.hero-title {
+  font-size: clamp(0.92rem, 1.8vw, 1.08rem);
+  font-weight: 600;
+  letter-spacing: 0.14em;
+  color: var(--gold);
+  margin-bottom: 1.35rem;
+}
+
+.hero-intro {
+  color: var(--text-on-dark);
+  font-size: 1.02rem;
+  max-width: 560px;
+  margin-bottom: 2rem;
+}
+
+.hero-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.9rem;
+  margin-bottom: 2.4rem;
+}
+
+.hero-meta {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 1.25rem;
+  padding-top: 1.4rem;
+  border-top: 1px solid rgba(255, 255, 255, 0.14);
+}
+
+.hero-meta-item {
+  display: flex;
+  flex-direction: column;
+}
+
+.meta-label {
+  font-size: 0.74rem;
+  text-transform: uppercase;
+  letter-spacing: 0.12em;
+  color: var(--text-on-dark-muted);
+}
+
+.meta-value {
+  font-size: 0.95rem;
+  font-weight: 600;
+  color: var(--white);
+}
+
+.hero-meta-divider {
+  width: 1px;
+  height: 34px;
+  background-color: rgba(200, 164, 93, 0.35);
+}
+
+/* Hero Photo Presentation */
+.hero-visual {
+  display: flex;
+  justify-content: center;
+  animation: fadeInScale 0.85s ease 0.15s both;
+}
+
+.photo-stage {
+  position: relative;
+  width: min(100%, 340px);
+}
+
+.photo-accent-frame {
+  position: absolute;
+  inset: 18px -16px -16px 18px;
+  border: 2px solid var(--gold);
+  border-radius: var(--radius-lg);
+  z-index: 0;
+}
+
+.photo-accent-dots {
+  position: absolute;
+  top: -18px;
+  left: -18px;
+  width: 96px;
+  height: 96px;
+  background-image: radial-gradient(var(--gold) 1.5px, transparent 1.5px);
+  background-size: 12px 12px;
+  opacity: 0.45;
+  z-index: 0;
+}
+
+.photo-frame {
+  position: relative;
+  z-index: 1;
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+  background-color: var(--navy-light);
+  border: 3px solid rgba(255, 255, 255, 0.15);
+  box-shadow: var(--shadow-lg);
+  aspect-ratio: 840 / 927;
+}
+
+.photo-frame img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center 18%;
+  transition: transform 0.5s ease;
+}
+
+.photo-frame:hover img {
+  transform: scale(1.03);
+}
+
+.hero-badge {
+  position: absolute;
+  bottom: 18px;
+  left: -12px;
+  z-index: 2;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  background-color: var(--white);
+  color: var(--navy);
+  font-size: 0.84rem;
+  font-weight: 600;
+  padding: 0.55rem 1rem;
+  border-radius: 999px;
+  box-shadow: var(--shadow-md);
+}
+
+.badge-dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background-color: var(--gold);
+}
+
+/* ==================== ABOUT SECTION ==================== */
+.about-card {
+  background-color: var(--white);
+  border: 1px solid var(--border-subtle);
+  border-top: 4px solid var(--gold);
+  border-radius: var(--radius-md);
+  padding: 2.2rem 1.75rem;
+  box-shadow: var(--shadow-sm);
+}
+
+.about-lead {
+  font-size: 1.07rem;
+  line-height: 1.8;
+  color: var(--text-main);
+  max-width: 900px;
+  margin-inline: auto;
+  text-align: center;
+  margin-bottom: 2.4rem;
+}
+
+.about-pillars {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1.25rem;
+}
+
+.pillar-item {
+  background-color: var(--surface-muted);
+  padding: 1.45rem;
+  border-radius: var(--radius-sm);
+  border-left: 3px solid var(--navy);
+  transition: transform var(--transition), border-color var(--transition), box-shadow var(--transition);
+}
+
+.pillar-item:hover {
+  transform: translateY(-4px);
+  border-left-color: var(--gold);
+  box-shadow: var(--shadow-sm);
+}
+
+.pillar-number {
+  display: inline-block;
+  font-family: var(--font-heading);
+  font-size: 1.25rem;
+  font-weight: 700;
+  color: var(--gold-dark);
+  margin-bottom: 0.35rem;
+}
+
+.pillar-item h3 {
+  font-size: 1.02rem;
+  color: var(--navy);
+  margin-bottom: 0.4rem;
+}
+
+.pillar-item p {
+  font-size: 0.92rem;
+  color: var(--text-muted);
+}
+
+/* ==================== EXPERIENCE TIMELINE ==================== */
+.timeline {
+  position: relative;
+  max-width: 920px;
+  margin-inline: auto;
+  padding-left: 1.8rem;
+}
+
+.timeline::before {
+  content: "";
+  position: absolute;
+  top: 6px;
+  bottom: 6px;
+  left: 6px;
+  width: 2px;
+  background-color: var(--gold);
+}
+
+.timeline-item {
+  position: relative;
+  margin-bottom: 2.2rem;
+}
+
+.timeline-item:last-child {
+  margin-bottom: 0;
+}
+
+.timeline-marker {
+  position: absolute;
+  left: -1.8rem;
+  top: 1.65rem;
+  width: 14px;
+  height: 14px;
+  border-radius: 50%;
+  background-color: var(--navy);
+  border: 3px solid var(--gold);
+}
+
+.timeline-card {
+  background-color: var(--white);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-md);
+  padding: 1.75rem;
+  box-shadow: var(--shadow-sm);
+  transition: transform var(--transition), box-shadow var(--transition);
+}
+
+.timeline-card:hover {
+  transform: translateY(-3px);
+  box-shadow: var(--shadow-md);
+}
+
+.timeline-header {
+  display: flex;
+  flex-direction: column;
+  gap: 0.65rem;
+  margin-bottom: 1.2rem;
+  padding-bottom: 1rem;
+  border-bottom: 1px solid var(--border-subtle);
+}
+
+.role-badge {
+  display: inline-block;
+  font-size: 0.72rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  background-color: var(--gold-soft);
+  color: var(--navy);
+  padding: 0.25rem 0.65rem;
+  border-radius: 999px;
+  margin-bottom: 0.45rem;
+}
+
+.timeline-role {
+  font-family: var(--font-heading);
+  font-size: 1.35rem;
+  color: var(--navy);
+  margin-bottom: 0.2rem;
+}
+
+.timeline-org {
+  font-weight: 600;
+  color: var(--text-muted);
+  font-size: 0.96rem;
+}
+
+.timeline-date {
+  align-self: flex-start;
+  font-size: 0.84rem;
+  font-weight: 600;
+  color: var(--navy);
+  background-color: var(--surface-muted);
+  border: 1px solid var(--border-subtle);
+  padding: 0.35rem 0.8rem;
+  border-radius: var(--radius-sm);
+  white-space: nowrap;
+}
+
+.company-note {
+  background-color: var(--surface-muted);
+  border-left: 3px solid var(--gold);
+  padding: 0.9rem 1.1rem;
+  border-radius: 0 var(--radius-sm) var(--radius-sm) 0;
+  font-size: 0.92rem;
+  color: var(--text-main);
+  margin-bottom: 1.25rem;
+}
+
+.responsibilities-heading {
+  font-size: 0.85rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  color: var(--navy);
+  margin-bottom: 0.75rem;
+}
+
+.responsibility-list {
+  display: grid;
+  gap: 0.55rem;
+}
+
+.responsibility-list li {
+  position: relative;
+  padding-left: 1.25rem;
+  font-size: 0.95rem;
+  color: var(--text-main);
+}
+
+.responsibility-list li::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 0.62em;
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background-color: var(--gold);
+}
+
+/* ==================== EDUCATION ==================== */
+.education-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1.35rem;
+}
+
+.edu-card {
+  background-color: var(--white);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-md);
+  padding: 1.6rem;
+  display: flex;
+  flex-direction: column;
+  box-shadow: var(--shadow-sm);
+  transition: transform var(--transition), box-shadow var(--transition), border-color var(--transition);
+}
+
+.edu-card:hover {
+  transform: translateY(-4px);
+  box-shadow: var(--shadow-md);
+  border-color: var(--gold);
+}
+
+.edu-card-featured {
+  background-color: var(--navy);
+  color: var(--white);
+  border-color: var(--gold);
+  border-width: 1.5px;
+}
+
+.edu-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.5rem;
+  margin-bottom: 0.9rem;
+}
+
+.edu-status {
+  display: inline-block;
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  padding: 0.28rem 0.7rem;
+  border-radius: 999px;
+  background-color: var(--surface-muted);
+  color: var(--navy);
+}
+
+.edu-status-ongoing {
+  background-color: var(--gold);
+  color: var(--navy);
+}
+
+.edu-level {
+  font-size: 0.76rem;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--gold);
+}
+
+.edu-degree {
+  font-family: var(--font-heading);
+  font-size: 1.22rem;
+  color: var(--navy);
+  margin-bottom: 0.35rem;
+}
+
+.edu-card-featured .edu-degree {
+  color: var(--white);
+}
+
+.edu-institution {
+  font-size: 0.95rem;
+  color: var(--text-muted);
+  margin-bottom: 1.25rem;
+  flex-grow: 1;
+}
+
+.edu-card-featured .edu-institution {
+  color: var(--text-on-dark);
+}
+
+.edu-footer {
+  padding-top: 0.85rem;
+  border-top: 1px solid var(--border-subtle);
+}
+
+.edu-card-featured .edu-footer {
+  border-top-color: rgba(255, 255, 255, 0.16);
+}
+
+.edu-result {
+  font-size: 0.9rem;
+  font-weight: 700;
+  color: var(--navy);
+}
+
+.edu-card-featured .edu-result {
+  color: var(--gold);
+}
+
+/* ==================== SKILLS & COMPUTER SKILLS ==================== */
+.skills-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1.1rem;
+}
+
+.skill-card {
+  background-color: var(--white);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-md);
+  padding: 1.25rem 1.35rem;
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  box-shadow: var(--shadow-sm);
+  transition: transform var(--transition), border-color var(--transition), box-shadow var(--transition);
+}
+
+.skill-card:hover {
+  transform: translateY(-3px);
+  border-color: var(--gold);
+  box-shadow: var(--shadow-md);
+}
+
+.skill-icon {
+  flex-shrink: 0;
+  width: 46px;
+  height: 46px;
+  border-radius: var(--radius-sm);
+  background-color: var(--navy);
+  color: var(--gold);
+  display: grid;
+  place-items: center;
+}
+
+.skill-icon svg {
+  width: 22px;
+  height: 22px;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.8;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+.skill-body {
+  flex-grow: 1;
+}
+
+.skill-body h3 {
+  font-size: 0.98rem;
+  font-weight: 600;
+  color: var(--navy);
+  margin-bottom: 0.5rem;
+}
+
+/* Clean non-percentage executive competency bar */
+.skill-indicator {
+  display: block;
+  height: 4px;
+  width: 44px;
+  background-color: var(--gold);
+  border-radius: 2px;
+  transition: width 0.35s ease;
+}
+
+.skill-card:hover .skill-indicator {
+  width: 100%;
+}
+
+.subsection-block {
+  margin-top: 3.75rem;
+  padding-top: 3rem;
+  border-top: 1px solid var(--border-subtle);
+}
+
+.computer-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1.25rem;
+}
+
+.computer-card {
+  background-color: var(--white);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-md);
+  padding: 1.4rem;
+  display: flex;
+  align-items: flex-start;
+  gap: 1rem;
+  box-shadow: var(--shadow-sm);
+  transition: transform var(--transition), box-shadow var(--transition);
+}
+
+.computer-card:hover {
+  transform: translateY(-3px);
+  box-shadow: var(--shadow-md);
+}
+
+.office-badge {
+  flex-shrink: 0;
+  width: 46px;
+  height: 46px;
+  border-radius: var(--radius-sm);
+  display: grid;
+  place-items: center;
+  font-weight: 700;
+  font-size: 1.15rem;
+  color: var(--white);
+}
+
+.office-word {
+  background-color: #1e4e8c;
+}
+
+.office-excel {
+  background-color: #1f6b45;
+}
+
+.office-ppt {
+  background-color: #b4472a;
+}
+
+.computer-card h4 {
+  font-size: 1rem;
+  color: var(--navy);
+  margin-bottom: 0.25rem;
+}
+
+.computer-card p {
+  font-size: 0.9rem;
+  color: var(--text-muted);
+}
+
+/* ==================== LANGUAGES ==================== */
+.language-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1.25rem;
+  max-width: 880px;
+  margin-inline: auto;
+}
+
+.language-card {
+  background-color: var(--white);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-md);
+  padding: 1.8rem 1.5rem;
+  text-align: center;
+  box-shadow: var(--shadow-sm);
+  transition: transform var(--transition), border-color var(--transition), box-shadow var(--transition);
+}
+
+.language-card:hover {
+  transform: translateY(-4px);
+  border-color: var(--gold);
+  box-shadow: var(--shadow-md);
+}
+
+.language-code {
+  width: 52px;
+  height: 52px;
+  margin: 0 auto 1rem;
+  border-radius: 50%;
+  background-color: var(--navy);
+  color: var(--gold);
+  font-family: var(--font-heading);
+  font-weight: 700;
+  font-size: 1rem;
+  display: grid;
+  place-items: center;
+}
+
+.language-card h3 {
+  font-size: 1.15rem;
+  color: var(--navy);
+  margin-bottom: 0.65rem;
+}
+
+.proficiency-pill {
+  display: inline-block;
+  font-size: 0.8rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  padding: 0.3rem 0.85rem;
+  border-radius: 999px;
+  background-color: var(--surface-muted);
+  color: var(--navy);
+  border: 1px solid var(--border-subtle);
+}
+
+.proficiency-native {
+  background-color: var(--gold-soft);
+  border-color: var(--gold);
+}
+
+/* ==================== REFERENCES ==================== */
+.references-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1.5rem;
+  max-width: 960px;
+  margin-inline: auto;
+}
+
+.reference-card {
+  background-color: var(--white);
+  border: 1px solid var(--border-subtle);
+  border-top: 3px solid var(--navy);
+  border-radius: var(--radius-md);
+  padding: 1.75rem;
+  box-shadow: var(--shadow-sm);
+  transition: transform var(--transition), border-top-color var(--transition), box-shadow var(--transition);
+}
+
+.reference-card:hover {
+  transform: translateY(-4px);
+  border-top-color: var(--gold);
+  box-shadow: var(--shadow-md);
+}
+
+.reference-header {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  padding-bottom: 1.15rem;
+  margin-bottom: 1.15rem;
+  border-bottom: 1px solid var(--border-subtle);
+}
+
+.reference-avatar {
+  flex-shrink: 0;
+  width: 52px;
+  height: 52px;
+  border-radius: 50%;
+  background-color: var(--navy);
+  color: var(--gold);
+  font-family: var(--font-heading);
+  font-weight: 700;
+  display: grid;
+  place-items: center;
+}
+
+.reference-card h3 {
+  font-family: var(--font-heading);
+  font-size: 1.18rem;
+  color: var(--navy);
+}
+
+.reference-role {
+  font-size: 0.9rem;
+  font-weight: 600;
+  color: var(--gold-dark);
+}
+
+.reference-org {
+  font-size: 0.9rem;
+  color: var(--text-muted);
+}
+
+.reference-contact {
+  display: grid;
+  gap: 0.55rem;
+  font-size: 0.93rem;
+}
+
+.ref-label {
+  font-weight: 600;
+  color: var(--navy);
+  margin-right: 0.35rem;
+}
+
+.reference-contact a {
+  color: var(--text-muted);
+  transition: color var(--transition);
+  word-break: break-word;
+}
+
+.reference-contact a:hover {
+  color: var(--gold-dark);
+}
+
+/* ==================== CONTACT SECTION ==================== */
+.contact-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 2.25rem;
+  align-items: start;
+}
+
+.contact-info h3 {
+  font-family: var(--font-heading);
+  font-size: 1.5rem;
+  margin-bottom: 0.75rem;
+}
+
+.contact-lead {
+  color: var(--text-on-dark-muted);
+  margin-bottom: 1.8rem;
+  max-width: 480px;
+}
+
+.contact-list {
+  display: grid;
+  gap: 1.35rem;
+}
+
+.contact-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 1rem;
+}
+
+.contact-icon {
+  flex-shrink: 0;
+  width: 44px;
+  height: 44px;
+  border-radius: var(--radius-sm);
+  background-color: rgba(200, 164, 93, 0.14);
+  border: 1px solid rgba(200, 164, 93, 0.35);
+  color: var(--gold);
+  display: grid;
+  place-items: center;
+}
+
+.contact-icon svg {
+  width: 20px;
+  height: 20px;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.8;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+.contact-label {
+  display: block;
+  font-size: 0.76rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.12em;
+  color: var(--gold);
+  margin-bottom: 0.2rem;
+}
+
+.phone-stack {
+  display: flex;
+  flex-direction: column;
+  gap: 0.2rem;
+}
+
+.contact-link,
+.contact-text {
+  color: var(--white);
+  font-size: 0.98rem;
+  transition: color var(--transition);
+}
+
+.contact-link:hover {
+  color: var(--gold);
+}
+
+/* Contact Form Card */
+.contact-form-card {
+  background-color: var(--white);
+  color: var(--text-main);
+  border-radius: var(--radius-md);
+  padding: 1.85rem;
+  box-shadow: var(--shadow-lg);
+}
+
+.contact-form-card h3 {
+  font-family: var(--font-heading);
+  font-size: 1.4rem;
+  color: var(--navy);
+  margin-bottom: 1.25rem;
+}
+
+.contact-form {
+  display: grid;
+  gap: 1rem;
+}
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+  gap: 0.35rem;
+}
+
+.form-group label {
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: var(--navy);
+}
+
+.form-group input,
+.form-group textarea {
+  font-family: var(--font-body);
+  font-size: 0.94rem;
+  color: var(--text-main);
+  background-color: var(--surface-muted);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-sm);
+  padding: 0.72rem 0.9rem;
+  transition: border-color var(--transition), background-color var(--transition);
+}
+
+.form-group input:focus,
+.form-group textarea:focus {
+  outline: none;
+  border-color: var(--gold);
+  background-color: var(--white);
+}
+
+.form-note {
+  font-size: 0.8rem;
+  color: var(--text-muted);
+  line-height: 1.5;
+}
+
+/* ==================== FOOTER ==================== */
+.site-footer {
+  background-color: var(--navy-dark);
+  color: var(--text-on-dark);
+  padding-block: 4rem 1.5rem;
+  border-top: 1px solid rgba(200, 164, 93, 0.25);
+}
+
+.footer-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 2.25rem;
+  align-items: start;
+}
+
+.footer-column {
+  min-width: 0;
+}
+
+.footer-column-title {
+  color: var(--white);
+  font-family: var(--font-heading);
+  font-size: 1.2rem;
+  margin-bottom: 0.85rem;
+}
+
+.footer-name {
+  font-family: var(--font-heading);
+  font-size: 1.35rem;
+  font-weight: 700;
+  color: var(--white);
+  letter-spacing: 0.04em;
+}
+
+.footer-role {
+  font-size: 0.78rem;
+  font-weight: 700;
+  color: var(--gold);
+  letter-spacing: 0.08em;
+  margin: 0.35rem 0 0.8rem;
+}
+
+.footer-intro,
+.footer-subtitle {
+  color: var(--text-on-dark-muted);
+  font-size: 0.9rem;
+  line-height: 1.7;
+}
+
+.footer-links {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0.65rem 1rem;
+}
+
+.footer-links a,
+.footer-contact a {
+  color: var(--text-on-dark-muted);
+  font-size: 0.9rem;
+  transition: color var(--transition);
+}
+
+.footer-links a:hover,
+.footer-contact a:hover {
+  color: var(--gold);
+}
+
+.footer-contact {
+  display: grid;
+  gap: 0.4rem;
+  margin-top: 1rem;
+}
+
+.voice-introduction {
+  margin: 0 0 2.5rem;
+  padding: clamp(1.25rem, 3vw, 2rem);
+  border: 1px solid rgba(200, 164, 93, 0.38);
+  border-radius: var(--radius-lg);
+  background: linear-gradient(135deg, #ffffff 0%, #f5f6f8 100%);
+  box-shadow: 0 18px 42px rgba(0, 0, 0, 0.2);
+  color: var(--navy);
+}
+
+.voice-introduction-header {
+  margin-bottom: 1.35rem;
+  text-align: center;
+}
+
+.voice-introduction-heading {
+  color: var(--navy);
+  font-size: 0.78rem;
+  font-weight: 700;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+}
+
+.voice-introduction-subtitle {
+  margin-top: 0.35rem;
+  color: #526075;
+  font-size: 0.9rem;
+}
+
+.voice-player {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr);
+  align-items: center;
+  gap: 1rem;
+  max-width: 860px;
+  margin-inline: auto;
+  padding: 1.15rem;
+  border: 1px solid rgba(16, 29, 53, 0.08);
+  border-radius: 16px;
+  background: #ffffff;
+  box-shadow: 0 10px 28px rgba(16, 29, 53, 0.1);
+}
+
+.voice-play-button {
+  display: grid;
+  width: 54px;
+  height: 54px;
+  flex: 0 0 54px;
+  place-items: center;
+  border: 0;
+  border-radius: 50%;
+  background: var(--navy);
+  color: #ffffff;
+  cursor: pointer;
+  transition: transform var(--transition), background-color var(--transition), box-shadow var(--transition);
+}
+
+.voice-play-button:hover:not(:disabled) {
+  transform: translateY(-2px);
+  background: #1a2c4e;
+  box-shadow: 0 8px 18px rgba(16, 29, 53, 0.2);
+}
+
+.voice-play-button:disabled {
+  opacity: 0.48;
+  cursor: not-allowed;
+}
+
+.voice-play-button svg {
+  width: 21px;
+  height: 21px;
+  fill: currentColor;
+}
+
+.voice-player-content {
+  min-width: 0;
+}
+
+.voice-player-title {
+  overflow: hidden;
+  color: var(--navy);
+  font-size: 0.94rem;
+  font-weight: 700;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.voice-waveform {
+  display: block;
+  width: 100%;
+  height: 38px;
+  margin: 0.55rem 0 0.35rem;
+  overflow: visible;
+}
+
+.voice-waveform-base,
+.voice-waveform-progress {
+  fill: none;
+  stroke-linecap: round;
+  stroke-width: 2.7;
+}
+
+.voice-waveform-base {
+  stroke: #d7dce4;
+}
+
+.voice-waveform-progress {
+  stroke: var(--gold);
+  clip-path: url(#voice-wave-clip);
+}
+
+.voice-player-controls {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+.voice-time {
+  flex: 0 0 auto;
+  color: #526075;
+  font-size: 0.75rem;
+  font-variant-numeric: tabular-nums;
+}
+
+.voice-seek,
+.voice-volume {
+  width: 100%;
+  height: 24px;
+  margin: 0;
+  accent-color: var(--gold-dark);
+  cursor: pointer;
+}
+
+.voice-seek {
+  min-width: 50px;
+}
+
+.voice-volume-group {
+  display: flex;
+  flex: 0 0 118px;
+  align-items: center;
+  gap: 0.4rem;
+  color: var(--navy);
+}
+
+.voice-volume-group svg {
+  width: 18px;
+  height: 18px;
+  flex: 0 0 18px;
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: 1.7;
+}
+
+.voice-player-status {
+  max-width: 860px;
+  margin: 0.7rem auto 0;
+  color: #526075;
+  font-size: 0.8rem;
+  text-align: center;
+}
+
+.voice-player-status:empty {
+  display: none;
+}
+
+.voice-introduction [hidden] {
+  display: none !important;
+}
+
+@media (max-width: 600px) {
+  .voice-player-controls {
+    flex-wrap: wrap;
+    gap: 0.4rem;
+  }
+
+  .voice-volume-group {
+    flex: 1 1 100%;
+    justify-content: flex-end;
+  }
+}
+
+.recorder-card {
+  padding: 1.25rem;
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  border-radius: var(--radius-lg);
+  background: linear-gradient(145deg, rgba(255, 255, 255, 0.1), rgba(255, 255, 255, 0.045));
+  box-shadow: 0 16px 38px rgba(0, 0, 0, 0.2);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+}
+
+.recorder-card [hidden] {
+  display: none !important;
+}
+
+.recorder-heading {
+  display: flex;
+  align-items: center;
+  gap: 0.85rem;
+  margin-bottom: 1rem;
+}
+
+.recorder-mic {
+  display: grid;
+  flex: 0 0 48px;
+  width: 48px;
+  height: 48px;
+  place-items: center;
+  color: var(--navy-dark);
+  background: var(--gold);
+  border-radius: 50%;
+  transition: transform var(--transition), box-shadow var(--transition);
+}
+
+.recorder-mic svg {
+  width: 23px;
+  height: 23px;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.8;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+.recorder-card:hover .recorder-mic {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 18px rgba(200, 164, 93, 0.3);
+}
+
+.recorder-heading h3 {
+  color: var(--white);
+  font-size: 1rem;
+  line-height: 1.35;
+}
+
+.recorder-heading p {
+  margin-top: 0.2rem;
+  color: var(--text-on-dark-muted);
+  font-size: 0.78rem;
+}
+
+.recorder-status-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+  margin: 0.8rem 0;
+}
+
+.recorder-status {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  color: var(--text-on-dark-muted);
+  font-size: 0.82rem;
+}
+
+.recorder-status-dot {
+  width: 9px;
+  height: 9px;
+  background: #8d9aad;
+  border-radius: 50%;
+}
+
+.recorder-card[data-state="recording"] .recorder-status {
+  color: #ffb1b1;
+}
+
+.recorder-card[data-state="recording"] .recorder-status-dot {
+  background: #f04444;
+  box-shadow: 0 0 0 4px rgba(240, 68, 68, 0.16);
+  animation: recorder-pulse 1.2s ease-in-out infinite;
+}
+
+.recorder-card[data-state="paused"] .recorder-status-dot {
+  background: var(--gold);
+}
+
+.recorder-timer {
+  color: var(--white);
+  font-variant-numeric: tabular-nums;
+  font-size: 0.9rem;
+  font-weight: 700;
+}
+
+.recorder-visualizer {
+  display: none;
+  align-items: center;
+  justify-content: center;
+  gap: 4px;
+  height: 28px;
+  margin: 0.7rem 0;
+}
+
+.recorder-card[data-state="recording"] .recorder-visualizer {
+  display: flex;
+}
+
+.recorder-visualizer span {
+  width: 4px;
+  height: 8px;
+  border-radius: 3px;
+  background: var(--gold);
+  animation: recorder-wave 0.8s ease-in-out infinite alternate;
+}
+
+.recorder-visualizer span:nth-child(2n) { animation-delay: 0.18s; }
+.recorder-visualizer span:nth-child(3n) { animation-delay: 0.36s; }
+
+.recorder-card[data-state="recording"] .recorder-mic {
+  animation: mic-recording 1.5s ease-in-out infinite;
+}
+
+.recorder-controls {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.55rem;
+}
+
+.recorder-button {
+  display: inline-flex;
+  min-height: 44px;
+  align-items: center;
+  justify-content: center;
+  gap: 0.45rem;
+  padding: 0.65rem 0.9rem;
+  border: 1px solid rgba(255, 255, 255, 0.22);
+  border-radius: 10px;
+  color: var(--white);
+  background: rgba(255, 255, 255, 0.08);
+  font: inherit;
+  font-size: 0.82rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: transform var(--transition), background-color var(--transition), border-color var(--transition);
+}
+
+.recorder-button:hover:not(:disabled) {
+  transform: translateY(-2px);
+  border-color: var(--gold);
+  background: rgba(200, 164, 93, 0.16);
+}
+
+.recorder-button:disabled {
+  opacity: 0.48;
+  cursor: not-allowed;
+}
+
+.recorder-button-primary {
+  color: var(--navy-dark);
+  background: var(--gold);
+  border-color: var(--gold);
+}
+
+.recorder-button-primary:hover:not(:disabled) {
+  background: #d7b875;
+}
+
+.recorder-button-danger {
+  border-color: rgba(240, 68, 68, 0.45);
+  color: #ffd1d1;
+}
+
+.recorder-audio {
+  display: block;
+  width: 100%;
+  max-width: 100%;
+  margin: 0.85rem 0;
+}
+
+.recorder-privacy,
+.recorder-error {
+  margin-top: 0.75rem;
+  color: var(--text-on-dark-muted);
+  font-size: 0.76rem;
+  line-height: 1.55;
+}
+
+.recorder-error {
+  color: #ffc0c0;
+}
+
+.footer-email {
+  font-size: 0.9rem;
+  color: var(--text-on-dark-muted);
+  transition: color var(--transition);
+}
+
+.footer-email:hover {
+  color: var(--gold);
+}
+
+.footer-meta {
+  display: flex;
+  flex-direction: column;
+  gap: 0.85rem;
+  align-items: flex-start;
+  margin-top: 2.5rem;
+  padding-top: 1.25rem;
+  border-top: 1px solid rgba(255, 255, 255, 0.12);
+}
+
+.copyright {
+  font-size: 0.84rem;
+  color: var(--text-on-dark-muted);
+}
+
+.back-to-top {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  gap: 0.4rem;
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: var(--gold);
+  transition: transform var(--transition);
+}
+
+.back-to-top svg {
+  width: 16px;
+  height: 16px;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 2;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+.back-to-top:hover {
+  transform: translateY(-2px);
+}
+
+@keyframes recorder-pulse {
+  50% { box-shadow: 0 0 0 7px rgba(240, 68, 68, 0.06); }
+}
+
+@keyframes recorder-wave {
+  to { height: 24px; }
+}
+
+@keyframes mic-recording {
+  50% { box-shadow: 0 0 0 8px rgba(200, 164, 93, 0.12); }
+}
+
+/* ==================== ANIMATIONS ==================== */
+@keyframes fadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(18px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes fadeInScale {
+  from {
+    opacity: 0;
+    transform: scale(0.96);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+/* ==================== RESPONSIVE BREAKPOINTS ==================== */
+@media (min-width: 640px) {
+  .about-pillars {
+    grid-template-columns: repeat(3, 1fr);
+  }
+
+  .education-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .skills-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .computer-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+
+  .language-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+
+  .references-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .footer-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .footer-recorder {
+    grid-column: 1 / -1;
+  }
+
+  .timeline-header {
+    flex-direction: row;
+    align-items: flex-start;
+    justify-content: space-between;
+  }
+}
+
+@media (min-width: 900px) {
+  .section {
+    padding-block: 5.5rem;
+  }
+
+  .hero-section {
+    padding-block: 5.25rem 6rem;
+  }
+
+  .hero-grid {
+    grid-template-columns: 1.2fr 0.85fr;
+    gap: 3.5rem;
+  }
+
+  .about-card {
+    padding: 3rem;
+  }
+
+  .education-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+
+  .contact-grid {
+    grid-template-columns: 1fr 1.05fr;
+    gap: 3.25rem;
+  }
+
+  .footer-grid {
+    grid-template-columns: 1fr 0.8fr 1.35fr;
+    gap: 2rem;
+  }
+
+  .footer-meta {
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+  }
+
+  .footer-recorder { grid-column: auto; }
+}
+
+/* Desktop Navigation */
+@media (min-width: 1060px) {
+  .nav-toggle-label {
+    display: none;
+  }
+
+  .primary-nav {
+    position: static;
+    max-height: none;
+    overflow: visible;
+    background: transparent;
+    border-bottom: none;
+  }
+
+  .nav-list {
+    flex-direction: row;
+    align-items: center;
+    padding: 0;
+    gap: 1.35rem;
+  }
+
+  .nav-link {
+    padding: 0.35rem 0;
+    font-size: 0.88rem;
+    position: relative;
+  }
+
+  .nav-link::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    bottom: 0;
+    width: 0;
+    height: 2px;
+    background-color: var(--gold);
+    transition: width var(--transition);
+  }
+
+  .nav-link:hover::after {
+    width: 100%;
+  }
+
+  .nav-cta-item {
+    margin-top: 0;
+    margin-left: 0.4rem;
+  }
+}
+
+/* ==================== OWNER MANAGEMENT ==================== */
+.owner-view {
+  width: min(92%, 720px);
+  min-height: 100vh;
+  margin: 0 auto;
+  padding: 3rem 0;
+  display: none;
+}
+
+.owner-mode .skip-link,
+.owner-mode .site-header,
+.owner-mode #main-content,
+.owner-mode .site-footer {
+  display: none !important;
+}
+
+.owner-mode .owner-view {
+  display: block;
+}
+
+.owner-mode {
+  background: #f5f6f8;
+}
+
+.owner-card {
+  padding: clamp(1.25rem, 4vw, 2rem);
+  border: 1px solid #e2e8f0;
+  border-radius: 18px;
+  background: #fff;
+  box-shadow: 0 18px 48px rgba(16, 29, 53, .12);
+}
+
+.owner-card h1 {
+  margin: 0 0 .4rem;
+  font-family: Georgia, serif;
+  font-size: clamp(1.5rem, 5vw, 2rem);
+}
+
+.owner-card h2 {
+  margin: 0;
+  font-size: 1rem;
+}
+
+.owner-card p {
+  color: #526075;
+  line-height: 1.6;
+}
+
+.owner-card label {
+  display: block;
+  margin: 1rem 0 .35rem;
+  font-size: .88rem;
+  font-weight: 700;
+}
+
+.owner-card input:not([type=file]) {
+  width: 100%;
+  min-height: 46px;
+  padding: .7rem .8rem;
+  border: 1px solid #cbd3df;
+  border-radius: 9px;
+  font: inherit;
+}
+
+.owner-card input[type=file] {
+  display: block;
+  width: 100%;
+  margin-top: .55rem;
+  padding: .7rem;
+  border: 1px dashed #cbd3df;
+  border-radius: 9px;
+}
+
+.owner-card button {
+  min-height: 44px;
+  padding: .65rem 1rem;
+  border: 1px solid #101d35;
+  border-radius: 9px;
+  background: #101d35;
+  color: #fff;
+  font: inherit;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.owner-card button:hover:not(:disabled) {
+  background: #1a2c4e;
+}
+
+.owner-card button:disabled {
+  opacity: .55;
+  cursor: wait;
+}
+
+.owner-card button.secondary {
+  border-color: #c8a45d;
+  background: #fff;
+  color: #101d35;
+}
+
+.owner-card button.danger {
+  border-color: #ad3434;
+  background: #fff;
+  color: #ad3434;
+}
+
+.owner-form-actions,
+.owner-record-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .6rem;
+  margin-top: 1rem;
+}
+
+.owner-message {
+  min-height: 1.5em;
+  margin: .8rem 0 0;
+  color: #526075;
+  font-size: .9rem;
+}
+
+.owner-message[data-kind=error] { color: #ad3434; }
+.owner-message[data-kind=success] { color: #236447; }
+
+.owner-dashboard-header {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 1rem;
+}
+
+.owner-dashboard-header p { margin: .35rem 0 0; }
+.owner-upload-box { margin-top: 1.6rem; padding-top: 1.3rem; border-top: 1px solid #e2e8f0; }
+.owner-upload-note,
+.owner-record-meta { font-size: .82rem; }
+.owner-card audio { display: block; width: 100%; margin-top: .8rem; }
+.owner-records { display: grid; gap: .8rem; margin-top: 1.5rem; }
+
+.owner-record {
+  min-width: 0;
+  padding: 1rem;
+  border: 1px solid #e2e8f0;
+  border-radius: 12px;
+}
+
+.owner-record-heading {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: .7rem;
+}
+
+.owner-record-name {
+  overflow-wrap: anywhere;
+  font-weight: 700;
+}
+
+.owner-record-state {
+  flex: 0 0 auto;
+  padding: .2rem .55rem;
+  border-radius: 999px;
+  background: #f5f6f8;
+  color: #526075;
+  font-size: .74rem;
+  font-weight: 700;
+  text-transform: uppercase;
+}
+
+.owner-record-state.published {
+  background: #f7f0e2;
+  color: #80652e;
+}
+
+[hidden] { display: none !important; }
+
+@media (max-width: 480px) {
+  .owner-view { padding: 1.5rem 0; }
+  .owner-dashboard-header { flex-direction: column; }
+  .owner-form-actions button,
+  .owner-record-actions button { flex: 1 1 100%; }
+}
+
+/* ==================== PRINT STYLESHEET ==================== */
+@media print {
+  * {
+    box-shadow: none !important;
+    text-shadow: none !important;
+  }
+
+  body {
+    color: #000000;
+    background: #ffffff;
+    font-size: 11pt;
+  }
+
+  .site-header,
+  .hero-actions,
+  .contact-form-card,
+  .back-to-top,
+  .photo-accent-frame,
+  .photo-accent-dots,
+  .hero-badge,
+  .skip-link {
+    display: none !important;
+  }
+
+  .section,
+  .hero-section {
+    padding-block: 1.25rem !important;
+    background: #ffffff !important;
+    color: #000000 !important;
+  }
+
+  .hero-section::after {
+    display: none;
+  }
+
+  .hero-grid {
+    grid-template-columns: 1.4fr 0.6fr;
+    gap: 1.5rem;
+  }
+
+  .hero-name,
+  .hero-title,
+  .hero-intro,
+  .meta-value,
+  .section-title,
+  .edu-card-featured,
+  .edu-card-featured .edu-degree,
+  .edu-card-featured .edu-institution,
+  .edu-card-featured .edu-result,
+  .contact-link,
+  .contact-text,
+  .footer-name {
+    color: #000000 !important;
+  }
+
+  .edu-card-featured,
+  .site-footer {
+    background: #ffffff !important;
+    border: 1px solid #cccccc !important;
+  }
+
+  .timeline-card,
+  .edu-card,
+  .reference-card,
+  .skill-card {
+    break-inside: avoid;
+    page-break-inside: avoid;
+  }
+}
+   </Style>
+</head>
+<body id="top">
+  <!-- Accessibility Skip Link -->
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <!-- ==================== NAVIGATION BAR ==================== -->
+  <header class="site-header">
+    <div class="container nav-container">
+      <a href="#home" class="brand-logo" aria-label="Mubtasim Fuad Home">
+        <span class="brand-monogram" aria-hidden="true">MF</span>
+        <span class="brand-text">MUBTASIM FUAD</span>
+      </a>
+
+      <!-- CSS-Only Mobile Menu Toggle -->
+      <input
+        type="checkbox"
+        id="nav-toggle"
+        class="nav-toggle"
+        aria-label="Toggle navigation menu"
+      />
+      <label for="nav-toggle" class="nav-toggle-label" aria-hidden="true">
+        <span></span>
+        <span></span>
+        <span></span>
+      </label>
+
+      <nav class="primary-nav" aria-label="Primary Navigation">
+        <ul class="nav-list">
+          <li><a href="#home" class="nav-link">Home</a></li>
+          <li><a href="#about" class="nav-link">About</a></li>
+          <li><a href="#experience" class="nav-link">Experience</a></li>
+          <li><a href="#education" class="nav-link">Education</a></li>
+          <li><a href="#skills" class="nav-link">Skills</a></li>
+          <li><a href="#languages" class="nav-link">Languages</a></li>
+          <li><a href="#references" class="nav-link">References</a></li>
+          <li><a href="#contact" class="nav-link">Contact</a></li>
+          <li class="nav-cta-item">
+            <a
+              href="assets/Mubtasim-Fuad-CV.pdf"
+              class="btn btn-gold btn-sm"
+              download="Mubtasim-Fuad-CV.pdf"
+            >
+              Download CV
+            </a>
+          </li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <!-- ==================== HERO SECTION ==================== -->
+    <section id="home" class="hero-section">
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <p class="hero-eyebrow">HELLO, I'M</p>
+          <h1 class="hero-name">MUBTASIM FUAD</h1>
+          <p class="hero-title">HR, ADMIN &amp; COMPLIANCE EXECUTIVE</p>
+          <p class="hero-intro">
+            Dedicated Human Resources, General Administration, and Statutory Compliance
+            professional in Bangladesh focused on structured people operations, regulatory
+            accuracy, and sustainable organizational growth.
+          </p>
+
+          <div class="hero-actions">
+            <a
+              href="assets/Mubtasim-Fuad-CV.pdf"
+              class="btn btn-gold"
+              download="Mubtasim-Fuad-CV.pdf"
+            >
+              <svg class="btn-icon" viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M12 3v12m0 0l-4-4m4 4l4-4M4 17v2a2 2 0 002 2h12a2 2 0 002-2v-2" />
+              </svg>
+              Download CV
+            </a>
+            <a href="#contact" class="btn btn-outline-light">
+              Contact Me
+            </a>
+          </div>
+
+          <div class="hero-meta" aria-label="Quick Highlights">
+            <div class="hero-meta-item">
+              <span class="meta-label">Experience</span>
+              <span class="meta-value">2+ Years in HR &amp; Compliance</span>
+            </div>
+            <div class="hero-meta-divider" aria-hidden="true"></div>
+            <div class="hero-meta-item">
+              <span class="meta-label">Current Study</span>
+              <span class="meta-value">EMBA, University of Dhaka</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-visual">
+          <div class="photo-stage">
+            <div class="photo-accent-frame" aria-hidden="true"></div>
+            <div class="photo-accent-dots" aria-hidden="true"></div>
+            <figure class="photo-frame">
+              <img
+                src="images/mubtasim-fuad-profile.png"
+                alt="Portrait photograph of Mubtasim Fuad, HR, Admin and Compliance Executive"
+                width="420"
+                height="480"
+                loading="eager"
+              />
+            </figure>
+            <div class="hero-badge" aria-label="Location">
+              <span class="badge-dot" aria-hidden="true"></span>
+              <span>Dhaka, Bangladesh</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== ABOUT ME ==================== -->
+    <section id="about" class="section section-light">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-eyebrow">Executive Profile</span>
+          <h2 class="section-title">About Me</h2>
+          <div class="title-underline" aria-hidden="true"></div>
+        </div>
+
+        <div class="about-card">
+          <div class="about-text">
+            <p class="about-lead">
+              HR professional with 2+ years of hands-on experience in human resource management,
+              general administration and statutory compliance at one of Bangladesh's leading
+              plastic toy manufacturers. Skilled in recruitment, attendance and leave management,
+              employee records and license documentation. Currently pursuing an EMBA at the
+              University of Dhaka and looking to contribute to organizational growth through
+              sound HR practices.
+            </p>
+          </div>
+
+          <div class="about-pillars">
+            <article class="pillar-item">
+              <span class="pillar-number" aria-hidden="true">01</span>
+              <h3>Human Resource Operations</h3>
+              <p>End-to-end recruitment, employee file administration, attendance tracking, and performance appraisal support.</p>
+            </article>
+            <article class="pillar-item">
+              <span class="pillar-number" aria-hidden="true">02</span>
+              <h3>Statutory Compliance</h3>
+              <p>Maintaining Trade, Factory, Environment, Fire, IRC, and ERC license records and renewal documentation.</p>
+            </article>
+            <article class="pillar-item">
+              <span class="pillar-number" aria-hidden="true">03</span>
+              <h3>Workplace Administration</h3>
+              <p>Overseeing daily administrative coordination, workplace safety, employee relations, and management reporting.</p>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== PROFESSIONAL EXPERIENCE ==================== -->
+    <section id="experience" class="section section-muted">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-eyebrow">Career Journey</span>
+          <h2 class="section-title">Professional Experience</h2>
+          <div class="title-underline" aria-hidden="true"></div>
+        </div>
+
+        <div class="timeline">
+          <!-- Position 1 -->
+          <article class="timeline-item">
+            <div class="timeline-marker" aria-hidden="true"></div>
+            <div class="timeline-card">
+              <div class="timeline-header">
+                <div>
+                  <span class="role-badge">Current Role</span>
+                  <h3 class="timeline-role">Executive – HR, Admin &amp; Compliance</h3>
+                  <p class="timeline-org">Aman Plastic Industries, Chawkbazar, Dhaka-1211</p>
+                </div>
+                <span class="timeline-date">January 2024 – Present</span>
+              </div>
+
+              <div class="company-note">
+                <strong>About the Organization:</strong> Aman Plastic Industries is a plastic toy
+                manufacturer producing 150+ toy items for domestic and export markets, with five
+                sister concerns in the group.
+              </div>
+
+              <h4 class="responsibilities-heading">Key Responsibilities</h4>
+              <ul class="responsibility-list">
+                <li>Manage day-to-day administration, attendance, leave, workplace safety, recruitment, and legal and corporate affairs.</li>
+                <li>Prepare monthly attendance reports.</li>
+                <li>Maintain monthly resignation and new recruitment lists.</li>
+                <li>Participate in end-to-end recruitment and selection.</li>
+                <li>Maintain employee personal files and records.</li>
+                <li>Manage wages, overtime and allowances records.</li>
+                <li>Support licensing and renewal documentation.</li>
+                <li>Maintain Trade, Factory, Environment, Fire, IRC and ERC license records.</li>
+                <li>Assist in performance appraisal processes.</li>
+                <li>Maintain communication between management and employees.</li>
+                <li>Help improve HR policies and administrative processes.</li>
+              </ul>
+            </div>
+          </article>
+
+          <!-- Position 2 -->
+          <article class="timeline-item">
+            <div class="timeline-marker" aria-hidden="true"></div>
+            <div class="timeline-card">
+              <div class="timeline-header">
+                <div>
+                  <h3 class="timeline-role">Radio Jockey (RJ)</h3>
+                  <p class="timeline-org">Radio Mukti FM 99.2, Bogura</p>
+                </div>
+                <span class="timeline-date">February 2017 – July 2017</span>
+              </div>
+
+              <h4 class="responsibilities-heading">Key Responsibilities</h4>
+              <ul class="responsibility-list">
+                <li>Hosted live programs on Bogura district's first community radio station.</li>
+                <li>Participated in social awareness programs.</li>
+                <li>Developed communication and public speaking skills.</li>
+                <li>Developed script-writing skills.</li>
+              </ul>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== EDUCATION ==================== -->
+    <section id="education" class="section section-light">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-eyebrow">Academic Background</span>
+          <h2 class="section-title">Education</h2>
+          <div class="title-underline" aria-hidden="true"></div>
+        </div>
+
+        <div class="education-grid">
+          <!-- Highlighted Ongoing EMBA -->
+          <article class="edu-card edu-card-featured">
+            <div class="edu-top">
+              <span class="edu-status edu-status-ongoing">Ongoing</span>
+              <span class="edu-level">Postgraduate</span>
+            </div>
+            <h3 class="edu-degree">EMBA – Marketing</h3>
+            <p class="edu-institution">University of Dhaka</p>
+            <div class="edu-footer">
+              <span class="edu-result">Status: Ongoing</span>
+            </div>
+          </article>
+
+          <!-- BBA -->
+          <article class="edu-card">
+            <div class="edu-top">
+              <span class="edu-status">Undergraduate</span>
+            </div>
+            <h3 class="edu-degree">BBA – Human Resource Management</h3>
+            <p class="edu-institution">Daffodil International University</p>
+            <div class="edu-footer">
+              <span class="edu-result">CGPA: 2.90 / 4.00</span>
+            </div>
+          </article>
+
+          <!-- HSC -->
+          <article class="edu-card">
+            <div class="edu-top">
+              <span class="edu-status">2019</span>
+            </div>
+            <h3 class="edu-degree">HSC – Science</h3>
+            <p class="edu-institution">Govt. Shah Sultan College</p>
+            <div class="edu-footer">
+              <span class="edu-result">GPA: 4.67 / 5.00</span>
+            </div>
+          </article>
+
+          <!-- SSC -->
+          <article class="edu-card">
+            <div class="edu-top">
+              <span class="edu-status">2017</span>
+            </div>
+            <h3 class="edu-degree">SSC – Science</h3>
+            <p class="edu-institution">Pre Cadet High School, Bogura</p>
+            <div class="edu-footer">
+              <span class="edu-result">GPA: 4.55 / 5.00</span>
+            </div>
+          </article>
+
+          <!-- JSC -->
+          <article class="edu-card">
+            <div class="edu-top">
+              <span class="edu-status">2014</span>
+            </div>
+            <h3 class="edu-degree">JSC</h3>
+            <p class="edu-institution">Pre Cadet High School, Bogura</p>
+            <div class="edu-footer">
+              <span class="edu-result">GPA: 5.00 / 5.00</span>
+            </div>
+          </article>
+
+          <!-- PSC -->
+          <article class="edu-card">
+            <div class="edu-top">
+              <span class="edu-status">2012</span>
+            </div>
+            <h3 class="edu-degree">PSC</h3>
+            <p class="edu-institution">Pre Cadet High School, Bogura</p>
+            <div class="edu-footer">
+              <span class="edu-result">GPA: 4.83 / 5.00</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== PROFESSIONAL & COMPUTER SKILLS ==================== -->
+    <section id="skills" class="section section-muted">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-eyebrow">Core Competencies</span>
+          <h2 class="section-title">Professional Skills</h2>
+          <div class="title-underline" aria-hidden="true"></div>
+        </div>
+
+        <div class="skills-grid">
+          <article class="skill-card">
+            <div class="skill-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><path d="M16 21v-2a4 4 0 00-4-4H6a4 4 0 00-4 4v2M9 11a4 4 0 100-8 4 4 0 000 8zm11 10v-2a4 4 0 00-3-3.87M16 3.13a4 4 0 010 7.75"/></svg>
+            </div>
+            <div class="skill-body">
+              <h3>Recruitment &amp; Selection</h3>
+              <span class="skill-indicator" aria-hidden="true"></span>
+            </div>
+          </article>
+
+          <article class="skill-card">
+            <div class="skill-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><path d="M21 15a2 2 0 01-2 2H7l-4 4V5a2 2 0 012-2h14a2 2 0 012 2z"/></svg>
+            </div>
+            <div class="skill-body">
+              <h3>Employee Relations &amp; Communication</h3>
+              <span class="skill-indicator" aria-hidden="true"></span>
+            </div>
+          </article>
+
+          <article class="skill-card">
+            <div class="skill-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><path d="M8 2v4m8-4v4M3 10h18M5 4h14a2 2 0 012 2v14a2 2 0 01-2 2H5a2 2 0 01-2-2V6a2 2 0 012-2z"/></svg>
+            </div>
+            <div class="skill-body">
+              <h3>Attendance, Leave &amp; Wage Records</h3>
+              <span class="skill-indicator" aria-hidden="true"></span>
+            </div>
+          </article>
+
+          <article class="skill-card">
+            <div class="skill-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><path d="M9 11l3 3L22 4M21 12v7a2 2 0 01-2 2H5a2 2 0 01-2-2V5a2 2 0 012-2h11"/></svg>
+            </div>
+            <div class="skill-body">
+              <h3>Performance Appraisal Support</h3>
+              <span class="skill-indicator" aria-hidden="true"></span>
+            </div>
+          </article>
+
+          <article class="skill-card">
+            <div class="skill-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+            </div>
+            <div class="skill-body">
+              <h3>Statutory Licensing &amp; Compliance</h3>
+              <span class="skill-indicator" aria-hidden="true"></span>
+            </div>
+          </article>
+
+          <article class="skill-card">
+            <div class="skill-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><path d="M22 19a2 2 0 01-2 2H4a2 2 0 01-2-2V5a2 2 0 012-2h5l2 3h9a2 2 0 012 2z"/></svg>
+            </div>
+            <div class="skill-body">
+              <h3>Employee File Management</h3>
+              <span class="skill-indicator" aria-hidden="true"></span>
+            </div>
+          </article>
+
+          <article class="skill-card">
+            <div class="skill-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><path d="M18 20V10M12 20V4M6 20v-6"/></svg>
+            </div>
+            <div class="skill-body">
+              <h3>HR Reporting to Management</h3>
+              <span class="skill-indicator" aria-hidden="true"></span>
+            </div>
+          </article>
+
+          <article class="skill-card">
+            <div class="skill-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+            </div>
+            <div class="skill-body">
+              <h3>Leading and Organizing Teams</h3>
+              <span class="skill-indicator" aria-hidden="true"></span>
+            </div>
+          </article>
+        </div>
+
+        <!-- Computer Skills Subsection -->
+        <div class="subsection-block">
+          <div class="section-header section-header-compact">
+            <span class="section-eyebrow">Office Productivity</span>
+            <h3 class="subsection-title">Computer Skills</h3>
+            <div class="title-underline" aria-hidden="true"></div>
+          </div>
+
+          <div class="computer-grid">
+            <article class="computer-card">
+              <div class="office-badge office-word" aria-hidden="true">W</div>
+              <div>
+                <h4>Microsoft Word</h4>
+                <p>Official correspondence, HR policies, documentation, and employee files.</p>
+              </div>
+            </article>
+
+            <article class="computer-card">
+              <div class="office-badge office-excel" aria-hidden="true">X</div>
+              <div>
+                <h4>Microsoft Excel</h4>
+                <p>Attendance logs, leave tracking, wage &amp; overtime records, and monthly HR reports.</p>
+              </div>
+            </article>
+
+            <article class="computer-card">
+              <div class="office-badge office-ppt" aria-hidden="true">P</div>
+              <div>
+                <h4>Microsoft PowerPoint</h4>
+                <p>Management presentations, orientation briefings, and structured reporting decks.</p>
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== LANGUAGE SKILLS ==================== -->
+    <section id="languages" class="section section-light">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-eyebrow">Communication</span>
+          <h2 class="section-title">Language Skills</h2>
+          <div class="title-underline" aria-hidden="true"></div>
+        </div>
+
+        <div class="language-grid">
+          <article class="language-card">
+            <div class="language-code" aria-hidden="true">BN</div>
+            <h3>Bengali</h3>
+            <span class="proficiency-pill proficiency-native">Native</span>
+          </article>
+
+          <article class="language-card">
+            <div class="language-code" aria-hidden="true">EN</div>
+            <h3>English</h3>
+            <span class="proficiency-pill">Proficient</span>
+          </article>
+
+          <article class="language-card">
+            <div class="language-code" aria-hidden="true">HI</div>
+            <h3>Hindi</h3>
+            <span class="proficiency-pill">Proficient</span>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== REFERENCES ==================== -->
+    <section id="references" class="section section-muted">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-eyebrow">Professional Endorsements</span>
+          <h2 class="section-title">References</h2>
+          <div class="title-underline" aria-hidden="true"></div>
+        </div>
+
+        <div class="references-grid">
+          <article class="reference-card">
+            <div class="reference-header">
+              <div class="reference-avatar" aria-hidden="true">MM</div>
+              <div>
+                <h3>Dr. Md. Mamun Mia</h3>
+                <p class="reference-role">Assistant Professor</p>
+                <p class="reference-org">Daffodil International University</p>
+              </div>
+            </div>
+            <ul class="reference-contact">
+              <li>
+                <span class="ref-label">Email:</span>
+                <a href="mailto:mdmamun.ba@diu.edu.bd">mdmamun.ba@diu.edu.bd</a>
+              </li>
+              <li>
+                <span class="ref-label">Phone:</span>
+                <a href="tel:+8801711851121">+88 01711-851121</a>
+              </li>
+            </ul>
+          </article>
+
+          <article class="reference-card">
+            <div class="reference-header">
+              <div class="reference-avatar" aria-hidden="true">MA</div>
+              <div>
+                <h3>Mostofa Monoar Asif</h3>
+                <p class="reference-role">Head of Accounts &amp; Finance</p>
+                <p class="reference-org">Aman Plastic Industries</p>
+              </div>
+            </div>
+            <ul class="reference-contact">
+              <li>
+                <span class="ref-label">Email:</span>
+                <a href="mailto:monoarasif@amanplastic.com">monoarasif@amanplastic.com</a>
+              </li>
+              <li>
+                <span class="ref-label">Phone:</span>
+                <a href="tel:+8801756729946">+88 01756-729946</a>
+              </li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== CONTACT SECTION ==================== -->
+    <section id="contact" class="section section-navy">
+      <div class="container">
+        <div class="section-header section-header-light">
+          <span class="section-eyebrow">Get In Touch</span>
+          <h2 class="section-title">Contact Me</h2>
+          <div class="title-underline" aria-hidden="true"></div>
+        </div>
+
+        <div class="contact-grid">
+          <div class="contact-info">
+            <h3>Direct Contact Information</h3>
+            <p class="contact-lead">
+              Available for HR, Administration, and Statutory Compliance roles, corporate
+              opportunities, and professional inquiries.
+            </p>
+
+            <ul class="contact-list">
+              <li class="contact-item">
+                <div class="contact-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24"><path d="M4 4h16a2 2 0 012 2v12a2 2 0 01-2 2H4a2 2 0 01-2-2V6a2 2 0 012-2zm16 2l-8 5-8-5"/></svg>
+                </div>
+                <div>
+                  <span class="contact-label">Email</span>
+                  <a href="mailto:fh0062910@gmail.com" class="contact-link">fh0062910@gmail.com</a>
+                </div>
+              </li>
+
+              <li class="contact-item">
+                <div class="contact-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07 19.5 19.5 0 01-6-6 19.79 19.79 0 01-3.07-8.67A2 2 0 014.11 2h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L8.09 9.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 16.92z"/></svg>
+                </div>
+                <div>
+                  <span class="contact-label">Phone</span>
+                  <div class="phone-stack">
+                    <a href="tel:+8801956963676" class="contact-link">+88 01956-963676</a>
+                    <a href="tel:+8801821616290" class="contact-link">+88 01821-616290</a>
+                  </div>
+                </div>
+              </li>
+
+              <li class="contact-item">
+                <div class="contact-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg>
+                </div>
+                <div>
+                  <span class="contact-label">Address</span>
+                  <p class="contact-text">
+                    Molla Bari 02, South Shanarpar, Siddhirgonj, Narayanganj, Bangladesh.
+                  </p>
+                </div>
+              </li>
+            </ul>
+          </div>
+
+          <div class="contact-form-card">
+            <h3>Send a Message</h3>
+            <form
+              class="contact-form"
+              action="mailto:fh0062910@gmail.com"
+              method="post"
+              enctype="text/plain"
+            >
+              <div class="form-group">
+                <label for="sender-name">Full Name</label>
+                <input
+                  type="text"
+                  id="sender-name"
+                  name="name"
+                  placeholder="Your full name"
+                  required
+                />
+              </div>
+
+              <div class="form-group">
+                <label for="sender-email">Email Address</label>
+                <input
+                  type="email"
+                  id="sender-email"
+                  name="email"
+                  placeholder="you@company.com"
+                  required
+                />
+              </div>
+
+              <div class="form-group">
+                <label for="sender-subject">Subject</label>
+                <input
+                  type="text"
+                  id="sender-subject"
+                  name="subject"
+                  placeholder="Role inquiry or message subject"
+                  required
+                />
+              </div>
+
+              <div class="form-group">
+                <label for="sender-message">Message</label>
+                <textarea
+                  id="sender-message"
+                  name="message"
+                  rows="4"
+                  placeholder="Write your message here..."
+                  required
+                ></textarea>
+              </div>
+
+              <button type="submit" class="btn btn-gold btn-full">
+                Compose Email Message
+              </button>
+              <p class="form-note">
+                Note: This is a static HTML form that opens your default email client. For direct
+                server-side submissions without an email app, connect a form backend such as
+                Netlify Forms or Formspree.
+              </p>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ==================== FOOTER ==================== -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <section class="footer-column footer-brand" aria-label="About Mubtasim Fuad">
+          <p class="footer-name">MUBTASIM FUAD</p>
+          <p class="footer-role">HR, ADMIN &amp; COMPLIANCE EXECUTIVE</p>
+          <p class="footer-intro">
+            Dedicated HR, administration, and compliance professional focused on thoughtful
+            people operations, regulatory accuracy, and sustainable organizational growth.
+          </p>
+        </section>
+
+        <nav class="footer-column footer-navigation" aria-label="Footer quick links">
+          <h2 class="footer-column-title">Quick Links</h2>
+          <ul class="footer-links">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#experience">Experience</a></li>
+            <li><a href="#education">Education</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
+        </nav>
+
+        <section class="footer-column footer-recorder" aria-labelledby="voice-note-heading">
+          <h2 class="footer-column-title">Voice Message Recorder</h2>
+          <div class="recorder-card" id="voice-recorder" data-state="idle">
+            <div class="recorder-heading">
+              <span class="recorder-mic" aria-hidden="true">
+                <svg viewBox="0 0 24 24">
+                  <rect x="9" y="2" width="6" height="12" rx="3"></rect>
+                  <path d="M5 10v2a7 7 0 0014 0v-2M12 19v3m-4 0h8"></path>
+                </svg>
+              </span>
+              <div>
+                <h3 id="voice-note-heading">Leave Me a Voice Message</h3>
+                <p class="footer-subtitle">Have something to discuss? Record a quick voice message and let me hear from you.</p>
+              </div>
+            </div>
+
+            <div class="recorder-status-row">
+              <p class="recorder-status" id="recorder-status" aria-live="polite">
+                <span class="recorder-status-dot" aria-hidden="true"></span>
+                <span id="recorder-status-text">Ready to record</span>
+              </p>
+              <span class="recorder-timer" id="recorder-timer" aria-label="Recording time">00:00</span>
+            </div>
+
+            <div class="recorder-visualizer" aria-hidden="true">
+              <span></span><span></span><span></span><span></span><span></span>
+              <span></span><span></span><span></span><span></span><span></span>
+              <span></span><span></span><span></span>
+            </div>
+
+            <p class="recorder-error" id="recorder-error" role="alert" hidden></p>
+
+            <audio class="recorder-audio" id="recorder-audio" controls preload="metadata" hidden>
+              Your browser does not support audio playback.
+            </audio>
+
+            <div class="recorder-controls">
+              <button class="recorder-button recorder-button-primary" id="record-start" type="button">Start Recording</button>
+              <button class="recorder-button" id="record-pause" type="button" hidden>Pause Recording</button>
+              <button class="recorder-button recorder-button-primary" id="record-resume" type="button" hidden>Resume Recording</button>
+              <button class="recorder-button recorder-button-danger" id="record-stop" type="button" hidden>Stop Recording</button>
+              <button class="recorder-button" id="play-recording" type="button" hidden>Play Recording</button>
+              <button class="recorder-button" id="pause-playback" type="button" hidden>Pause Playback</button>
+              <button class="recorder-button" id="delete-recording" type="button" hidden>Delete Recording</button>
+              <button class="recorder-button recorder-button-primary" id="download-recording" type="button" hidden>Download Voice Note</button>
+            </div>
+            <p class="recorder-privacy">
+              Your recording stays in this browser and is never uploaded. Download it if you want to keep it.
+              Microphone access requires HTTPS or localhost.
+            </p>
+          </div>
+        </section>
+      </div>
+
+      <section class="voice-introduction" aria-labelledby="voice-introduction-heading">
+        <header class="voice-introduction-header">
+          <h2 class="voice-introduction-heading" id="voice-introduction-heading">LISTEN TO MY INTRODUCTION</h2>
+          <p class="voice-introduction-subtitle">Get to know me through my personal voice introduction.</p>
+        </header>
+        <div class="voice-player">
+          <button class="voice-play-button" id="voice-intro-play" type="button" aria-label="Play introduction" disabled>
+            <svg id="voice-intro-play-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z"></path></svg>
+          </button>
+          <div class="voice-player-content">
+            <p class="voice-player-title">Mubtasim Fuad – Personal Introduction</p>
+            <svg class="voice-waveform" id="voice-intro-waveform" viewBox="0 0 260 40" preserveAspectRatio="none" role="img" aria-label="Audio waveform">
+              <defs><clipPath id="voice-wave-clip"><rect id="voice-intro-wave-clip" x="0" y="0" width="0" height="40"></rect></clipPath></defs>
+              <g class="voice-waveform-base" id="voice-intro-wave-base"></g>
+              <g class="voice-waveform-progress" id="voice-intro-wave-progress"></g>
+            </svg>
+            <div class="voice-player-controls">
+              <span class="voice-time" id="voice-intro-current" aria-label="Current playback time">0:00</span>
+              <input class="voice-seek" id="voice-intro-seek" type="range" min="0" max="100" value="0" step="0.1" aria-label="Seek introduction" disabled>
+              <span class="voice-time" id="voice-intro-duration" aria-label="Total duration">0:00</span>
+              <label class="voice-volume-group" aria-label="Volume">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 10v4h4l5 4V6l-5 4H4z"></path><path d="M16 9a5 5 0 010 6m2-9a9 9 0 010 12"></path></svg>
+                <input class="voice-volume" id="voice-intro-volume" type="range" min="0" max="1" value="0.8" step="0.01" aria-label="Volume level">
+              </label>
+            </div>
+          </div>
+        </div>
+        <p class="voice-player-status" id="voice-intro-status" role="status" aria-live="polite"></p>
+        <audio id="voice-intro-audio" preload="metadata"></audio>
+      </section>
+
+      <div class="footer-meta">
+        <div>
+          <p class="copyright">&copy; 2026 Mubtasim Fuad. All rights reserved.</p>
+          <div class="footer-contact">
+            <a href="mailto:fh0062910@gmail.com">fh0062910@gmail.com</a>
+            <a href="tel:+8801956963676">+88 01956-963676</a>
+          </div>
+        </div>
+        <a href="#top" class="back-to-top" aria-label="Back to top">
+          <span>Back to Top</span>
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 19V5m0 0l-6 6m6-6l6 6"/></svg>
+        </a>
+      </div>
+    </div>
+  </footer>
+  <main class="owner-view" id="owner-view" aria-label="Owner management">
+    <section class="owner-card" id="owner-login-card" aria-labelledby="owner-login-title">
+      <h1 id="owner-login-title">Owner sign in</h1>
+      <p>Sign in to manage the personal voice introduction.</p>
+      <form id="owner-login-form">
+        <label for="owner-username">Username</label>
+        <input id="owner-username" name="username" autocomplete="username" required maxlength="120">
+        <label for="owner-password">Password</label>
+        <input id="owner-password" name="password" type="password" autocomplete="current-password" required>
+        <div class="owner-form-actions"><button type="submit">Sign in</button></div>
+      </form>
+      <p class="owner-message" id="owner-login-message" role="status" aria-live="polite"></p>
+    </section>
+
+    <section class="owner-card" id="owner-dashboard-card" hidden aria-labelledby="owner-dashboard-title">
+      <div class="owner-dashboard-header">
+        <div>
+          <h1 id="owner-dashboard-title">Voice introduction</h1>
+          <p>Signed in as <strong id="owner-name"></strong></p>
+        </div>
+        <button type="button" class="secondary" id="owner-logout-button">Sign out</button>
+      </div>
+      <div class="owner-upload-box">
+        <h2>Upload or replace voice note</h2>
+        <p class="owner-upload-note">Choose an MP3, WAV, OGG, or M4A file up to 20 MB. New uploads are saved as drafts and remain private until published.</p>
+        <form id="owner-upload-form">
+          <label for="owner-audio-file">Voice note</label>
+          <input id="owner-audio-file" name="audio" type="file" accept=".mp3,.wav,.ogg,.m4a,audio/mpeg,audio/wav,audio/ogg,audio/mp4" required>
+          <audio id="owner-upload-preview" controls preload="metadata" hidden></audio>
+          <div class="owner-form-actions"><button type="submit" id="owner-save-button">Save voice note</button></div>
+        </form>
+        <p class="owner-message" id="owner-upload-message" role="status" aria-live="polite"></p>
+      </div>
+      <div>
+        <h2>Saved voice notes</h2>
+        <div class="owner-records" id="owner-audio-records" aria-live="polite"></div>
+        <p class="owner-message" id="owner-records-message" role="status" aria-live="polite"></p>
+      </div>
+    </section>
+  </main>
+  <script>
+    (() => {
+      "use strict";
+
+      const isOwnerView = window.location.pathname === "/owner" || window.location.hash === "#owner";
+      if (!isOwnerView) return;
+
+      document.body.classList.add("owner-mode");
+      document.title = "Owner Audio Management | Mubtasim Fuad";
+
+      const loginCard = document.getElementById("owner-login-card");
+      const dashboardCard = document.getElementById("owner-dashboard-card");
+      const loginForm = document.getElementById("owner-login-form");
+      const loginMessage = document.getElementById("owner-login-message");
+      let csrfToken = "";
+      let localPreviewUrl = "";
+
+      const showMessage = (element, text, kind) => {
+        element.textContent = text || "";
+        element.dataset.kind = kind || "";
+      };
+
+      const request = async (url, options = {}) => {
+        const headers = { ...(options.headers || {}) };
+        if (csrfToken && options.method && options.method !== "GET") {
+          headers["X-CSRF-Token"] = csrfToken;
+        }
+        const response = await fetch(url, {
+          credentials: "same-origin",
+          ...options,
+          headers
+        });
+        const payload = await response.json();
+        if (!response.ok) {
+          const error = new Error(payload.error || "The request could not be completed.");
+          error.status = response.status;
+          throw error;
+        }
+        return payload;
+      };
+
+      const getCsrfToken = async () => {
+        const result = await request("/api/admin/csrf");
+        csrfToken = result.token;
+      };
+
+      const formatBytes = (size) => `${(size / (1024 * 1024)).toFixed(2)} MB`;
+
+      const refreshAudioList = async () => {
+        const list = document.getElementById("owner-audio-records");
+        const message = document.getElementById("owner-records-message");
+        list.replaceChildren();
+        try {
+          const result = await request("/api/admin/audio");
+          if (!result.audio.length) {
+            showMessage(message, "No voice notes have been saved yet.", "");
+            return;
+          }
+          showMessage(message, "", "");
+          result.audio.forEach((record) => {
+            const item = document.createElement("article");
+            item.className = "owner-record";
+
+            const heading = document.createElement("div");
+            heading.className = "owner-record-heading";
+            const name = document.createElement("span");
+            name.className = "owner-record-name";
+            name.textContent = record.originalName;
+            const state = document.createElement("span");
+            state.className = `owner-record-state${record.status === "published" ? " published" : ""}`;
+            state.textContent = record.status;
+            heading.append(name, state);
+
+            const metadata = document.createElement("p");
+            metadata.className = "owner-record-meta";
+            metadata.textContent = `${record.mimeType} · ${formatBytes(record.size)}`;
+
+            const player = document.createElement("audio");
+            player.controls = true;
+            player.preload = "none";
+            player.src = record.audioUrl || record.previewUrl;
+            player.setAttribute("aria-label", `Preview ${record.originalName}`);
+
+            const actions = document.createElement("div");
+            actions.className = "owner-record-actions";
+
+            if (record.status !== "published") {
+              const publish = document.createElement("button");
+              publish.type = "button";
+              publish.textContent = "Publish";
+              publish.addEventListener("click", async () => {
+                publish.disabled = true;
+                try {
+                  const result = await request(`/api/admin/audio/${encodeURIComponent(record.id)}/publish`, { method: "POST" });
+                  showMessage(message, result.message, "success");
+                  await refreshAudioList();
+                } catch (error) {
+                  publish.disabled = false;
+                  showMessage(message, error.message, "error");
+                }
+              });
+              actions.append(publish);
+            }
+
+            const remove = document.createElement("button");
+            remove.type = "button";
+            remove.className = "danger";
+            remove.textContent = "Delete";
+            remove.addEventListener("click", async () => {
+              if (!window.confirm(`Delete "${record.originalName}"?`)) return;
+              remove.disabled = true;
+              try {
+                const result = await request(`/api/admin/audio/${encodeURIComponent(record.id)}`, { method: "DELETE" });
+                showMessage(message, result.message, "success");
+                await refreshAudioList();
+              } catch (error) {
+                remove.disabled = false;
+                showMessage(message, error.message, "error");
+              }
+            });
+            actions.append(remove);
+
+            item.append(heading, metadata, player, actions);
+            list.append(item);
+          });
+        } catch (error) {
+          showMessage(message, error.message, "error");
+        }
+      };
+
+      const configureUpload = () => {
+        const form = document.getElementById("owner-upload-form");
+        const input = document.getElementById("owner-audio-file");
+        const preview = document.getElementById("owner-upload-preview");
+        const message = document.getElementById("owner-upload-message");
+        const saveButton = document.getElementById("owner-save-button");
+
+        input.addEventListener("change", () => {
+          showMessage(message, "", "");
+          if (localPreviewUrl) URL.revokeObjectURL(localPreviewUrl);
+          localPreviewUrl = "";
+          preview.hidden = true;
+          preview.removeAttribute("src");
+          const file = input.files[0];
+          if (!file) return;
+          const extension = file.name.split(".").pop().toLowerCase();
+          if (!["mp3", "wav", "ogg", "m4a"].includes(extension)) {
+            input.value = "";
+            showMessage(message, "Choose an MP3, WAV, OGG, or M4A file.", "error");
+            return;
+          }
+          if (file.size === 0 || file.size > 20 * 1024 * 1024) {
+            input.value = "";
+            showMessage(message, file.size > 20 * 1024 * 1024 ? "The file exceeds the 20 MB limit." : "The selected file is empty.", "error");
+            return;
+          }
+          localPreviewUrl = URL.createObjectURL(file);
+          preview.src = localPreviewUrl;
+          preview.hidden = false;
+          preview.load();
+        });
+
+        form.addEventListener("submit", async (event) => {
+          event.preventDefault();
+          const file = input.files[0];
+          if (!file) {
+            showMessage(message, "Choose an audio file first.", "error");
+            return;
+          }
+          saveButton.disabled = true;
+          showMessage(message, "Saving your voice note…", "");
+          try {
+            const body = new FormData();
+            body.append("audio", file);
+            const result = await request("/api/admin/audio", { method: "POST", body });
+            showMessage(message, result.message, "success");
+            await refreshAudioList();
+          } catch (error) {
+            showMessage(message, error.message, "error");
+          } finally {
+            saveButton.disabled = false;
+          }
+        });
+      };
+
+      const buildDashboard = (username) => {
+        loginCard.hidden = true;
+        dashboardCard.hidden = false;
+        document.getElementById("owner-name").textContent = username;
+        configureUpload();
+        refreshAudioList();
+      };
+
+      document.getElementById("owner-logout-button").addEventListener("click", async () => {
+        try {
+          await request("/api/admin/logout", { method: "POST" });
+          csrfToken = "";
+          dashboardCard.hidden = true;
+          loginCard.hidden = false;
+          loginForm.reset();
+          showMessage(loginMessage, "You have signed out.", "success");
+        } catch (error) {
+          showMessage(document.getElementById("owner-records-message"), error.message, "error");
+        }
+      });
+
+      loginForm.addEventListener("submit", async (event) => {
+        event.preventDefault();
+        const button = loginForm.querySelector("button[type=submit]");
+        button.disabled = true;
+        showMessage(loginMessage, "Signing in…", "");
+        try {
+          const result = await request("/api/admin/login", {
+            method: "POST",
+            headers: { "Content-Type": "application/json" },
+            body: JSON.stringify({
+              username: loginForm.elements.username.value,
+              password: loginForm.elements.password.value
+            })
+          });
+          loginForm.reset();
+          await getCsrfToken();
+          buildDashboard(result.username);
+        } catch (error) {
+          showMessage(loginMessage, error.message, "error");
+        } finally {
+          button.disabled = false;
+        }
+      });
+
+      request("/api/admin/session")
+        .then(async (result) => {
+          await getCsrfToken();
+          buildDashboard(result.username);
+        })
+        .catch((error) => {
+          if (error.status !== 401) showMessage(loginMessage, error.message, "error");
+        });
+
+      window.addEventListener("beforeunload", () => {
+        if (localPreviewUrl) URL.revokeObjectURL(localPreviewUrl);
+      });
+    })();
+  </script>
+  <script>
+    (() => {
+      "use strict";
+
+      const audio = document.getElementById("voice-intro-audio");
+      const playButton = document.getElementById("voice-intro-play");
+      const playIcon = document.getElementById("voice-intro-play-icon");
+      const seek = document.getElementById("voice-intro-seek");
+      const volume = document.getElementById("voice-intro-volume");
+      const currentTime = document.getElementById("voice-intro-current");
+      const duration = document.getElementById("voice-intro-duration");
+      const status = document.getElementById("voice-intro-status");
+      const waveformBase = document.getElementById("voice-intro-wave-base");
+      const waveformProgress = document.getElementById("voice-intro-wave-progress");
+      const waveformClip = document.getElementById("voice-intro-wave-clip");
+      const waveformHeights = [8, 14, 20, 12, 26, 34, 18, 12, 24, 31, 16, 9, 22, 35, 25, 14, 30, 18, 10, 25, 34, 16, 11, 28, 20, 32, 13, 24, 17, 9, 22, 31, 14, 26, 18, 10, 23, 34, 16, 27, 12, 20, 30, 14, 24, 9, 18, 32, 13, 26, 17, 22, 11, 29, 16, 24, 12, 20, 31, 14, 25, 10, 19, 28, 15];
+
+      const formatTime = (seconds) => {
+        if (!Number.isFinite(seconds) || seconds < 0) return "0:00";
+        const total = Math.floor(seconds);
+        return `${Math.floor(total / 60)}:${String(total % 60).padStart(2, "0")}`;
+      };
+
+      const createWaveform = () => {
+        const lines = waveformHeights.map((height, index) => {
+          const x = 2 + index * 4;
+          const halfHeight = height / 2;
+          return `<line x1="${x}" y1="${20 - halfHeight}" x2="${x}" y2="${20 + halfHeight}"></line>`;
+        }).join("");
+        waveformBase.innerHTML = lines;
+        waveformProgress.innerHTML = lines;
+      };
+
+      const updatePlayback = () => {
+        const progress = audio.duration ? (audio.currentTime / audio.duration) * 100 : 0;
+        seek.value = String(progress);
+        currentTime.textContent = formatTime(audio.currentTime);
+        waveformClip.setAttribute("width", String((progress / 100) * 260));
+      };
+
+      const setPlayingState = (playing) => {
+        playButton.setAttribute("aria-label", playing ? "Pause introduction" : "Play introduction");
+        playIcon.innerHTML = playing
+          ? '<path d="M7 5h4v14H7zM14 5h4v14h-4z"></path>'
+          : '<path d="M8 5v14l11-7z"></path>';
+      };
+
+      createWaveform();
+      audio.volume = Number(volume.value);
+
+      fetch("/api/voice-introduction", { headers: { Accept: "application/json" } })
+        .then((response) => {
+          if (!response.ok) throw new Error("The introduction could not be loaded.");
+          return response.json();
+        })
+        .then((voice) => {
+          if (!voice.audioUrl) {
+            status.textContent = "The personal introduction is not available yet.";
+            return;
+          }
+          audio.src = voice.audioUrl;
+          audio.load();
+          playButton.disabled = false;
+          seek.disabled = false;
+          status.textContent = "";
+        })
+        .catch(() => {
+          status.textContent = "The personal introduction could not be loaded right now.";
+        });
+
+      playButton.addEventListener("click", async () => {
+        if (audio.paused) {
+          try {
+            await audio.play();
+          } catch {
+            status.textContent = "Playback could not start. Please try again.";
+          }
+        } else {
+          audio.pause();
+        }
+      });
+
+      audio.addEventListener("play", () => setPlayingState(true));
+      audio.addEventListener("pause", () => setPlayingState(false));
+      audio.addEventListener("ended", () => {
+        setPlayingState(false);
+        audio.currentTime = 0;
+      });
+      audio.addEventListener("loadedmetadata", () => {
+        duration.textContent = formatTime(audio.duration);
+        updatePlayback();
+      });
+      audio.addEventListener("timeupdate", updatePlayback);
+      audio.addEventListener("error", () => {
+        status.textContent = "The audio file could not be played. Please try again later.";
+        playButton.disabled = true;
+        seek.disabled = true;
+      });
+      seek.addEventListener("input", () => {
+        if (Number.isFinite(audio.duration)) {
+          audio.currentTime = (Number(seek.value) / 100) * audio.duration;
+        }
+      });
+      volume.addEventListener("input", () => {
+        audio.volume = Number(volume.value);
+      });
+    })();
+  </script>
+  <script>
+    (() => {
+      "use strict";
+
+      const card = document.getElementById("voice-recorder");
+      const statusText = document.getElementById("recorder-status-text");
+      const timer = document.getElementById("recorder-timer");
+      const errorMessage = document.getElementById("recorder-error");
+      const audio = document.getElementById("recorder-audio");
+      const buttons = {
+        start: document.getElementById("record-start"),
+        pause: document.getElementById("record-pause"),
+        resume: document.getElementById("record-resume"),
+        stop: document.getElementById("record-stop"),
+        play: document.getElementById("play-recording"),
+        pausePlayback: document.getElementById("pause-playback"),
+        remove: document.getElementById("delete-recording"),
+        download: document.getElementById("download-recording")
+      };
+
+      let mediaRecorder = null;
+      let microphoneStream = null;
+      let audioChunks = [];
+      let recordingBlob = null;
+      let recordingUrl = null;
+      let recordingStartedAt = 0;
+      let elapsedBeforeResume = 0;
+      let timerInterval = null;
+      let selectedMimeType = "";
+
+      const setVisible = (element, visible) => {
+        element.hidden = !visible;
+      };
+
+      const setState = (state, label) => {
+        card.dataset.state = state;
+        statusText.textContent = label;
+      };
+
+      const formatTime = (milliseconds) => {
+        const totalSeconds = Math.floor(milliseconds / 1000);
+        const minutes = Math.floor(totalSeconds / 60).toString().padStart(2, "0");
+        const seconds = (totalSeconds % 60).toString().padStart(2, "0");
+        return `${minutes}:${seconds}`;
+      };
+
+      const stopTimer = () => {
+        if (timerInterval !== null) {
+          window.clearInterval(timerInterval);
+          timerInterval = null;
+        }
+      };
+
+      const updateTimer = () => {
+        timer.textContent = formatTime(elapsedBeforeResume + (Date.now() - recordingStartedAt));
+      };
+
+      const releaseMicrophone = () => {
+        if (microphoneStream) {
+          microphoneStream.getTracks().forEach((track) => track.stop());
+          microphoneStream = null;
+        }
+      };
+
+      const showError = (message) => {
+        errorMessage.textContent = message;
+        setVisible(errorMessage, true);
+        setState("error", "Unable to record");
+      };
+
+      const clearRecording = () => {
+        audio.pause();
+        audio.removeAttribute("src");
+        audio.load();
+        if (recordingUrl) {
+          URL.revokeObjectURL(recordingUrl);
+          recordingUrl = null;
+        }
+        recordingBlob = null;
+        audioChunks = [];
+        elapsedBeforeResume = 0;
+        timer.textContent = "00:00";
+        setVisible(audio, false);
+        setVisible(buttons.play, false);
+        setVisible(buttons.pausePlayback, false);
+        setVisible(buttons.remove, false);
+        setVisible(buttons.download, false);
+      };
+
+      const showCompletedRecording = () => {
+        stopTimer();
+        releaseMicrophone();
+        if (!recordingBlob || recordingBlob.size === 0) {
+          showError("No audio was captured. Please check your microphone and try again.");
+          setVisible(buttons.start, true);
+          setVisible(buttons.pause, false);
+          setVisible(buttons.stop, false);
+          return;
+        }
+        recordingUrl = URL.createObjectURL(recordingBlob);
+        audio.src = recordingUrl;
+        setVisible(audio, true);
+        setVisible(buttons.start, false);
+        setVisible(buttons.pause, false);
+        setVisible(buttons.resume, false);
+        setVisible(buttons.stop, false);
+        setVisible(buttons.play, true);
+        setVisible(buttons.pausePlayback, false);
+        setVisible(buttons.remove, true);
+        setVisible(buttons.download, true);
+        setState("completed", "Recording ready");
+      };
+
+      const startRecording = async () => {
+        if (mediaRecorder && mediaRecorder.state !== "inactive") return;
+        if (!navigator.mediaDevices || !navigator.mediaDevices.getUserMedia || typeof MediaRecorder === "undefined") {
+          showError("Audio recording is not supported in this browser. Try a current version of Chrome, Edge, Firefox, or Safari. Microphone access also requires HTTPS or localhost.");
+          return;
+        }
+
+        clearRecording();
+        setVisible(errorMessage, false);
+        setVisible(buttons.start, false);
+        setVisible(buttons.pause, false);
+        setVisible(buttons.resume, false);
+        setVisible(buttons.stop, false);
+        setState("requesting", "Waiting for microphone permission");
+
+        try {
+          microphoneStream = await navigator.mediaDevices.getUserMedia({ audio: true });
+          const preferredTypes = [
+            "audio/webm;codecs=opus",
+            "audio/ogg;codecs=opus",
+            "audio/mp4"
+          ];
+          selectedMimeType = preferredTypes.find((type) =>
+            typeof MediaRecorder.isTypeSupported !== "function" || MediaRecorder.isTypeSupported(type)
+          ) || "";
+
+          mediaRecorder = selectedMimeType
+            ? new MediaRecorder(microphoneStream, { mimeType: selectedMimeType })
+            : new MediaRecorder(microphoneStream);
+          audioChunks = [];
+          elapsedBeforeResume = 0;
+          mediaRecorder.addEventListener("dataavailable", (event) => {
+            if (event.data && event.data.size > 0) audioChunks.push(event.data);
+          });
+          mediaRecorder.addEventListener("stop", () => {
+            recordingBlob = new Blob(audioChunks, {
+              type: mediaRecorder.mimeType || selectedMimeType || "application/octet-stream"
+            });
+            showCompletedRecording();
+          }, { once: true });
+          mediaRecorder.addEventListener("error", () => {
+            stopTimer();
+            releaseMicrophone();
+            showError("Something went wrong while recording. Please try again.");
+            setVisible(buttons.start, true);
+            setVisible(buttons.pause, false);
+            setVisible(buttons.resume, false);
+            setVisible(buttons.stop, false);
+          }, { once: true });
+
+          mediaRecorder.start();
+          recordingStartedAt = Date.now();
+          timerInterval = window.setInterval(updateTimer, 250);
+          setState("recording", "Recording");
+          setVisible(buttons.pause, true);
+          setVisible(buttons.stop, true);
+        } catch (error) {
+          releaseMicrophone();
+          setVisible(buttons.start, true);
+          setVisible(buttons.pause, false);
+          setVisible(buttons.resume, false);
+          setVisible(buttons.stop, false);
+          if (error && (error.name === "NotAllowedError" || error.name === "PermissionDeniedError")) {
+            showError("Microphone access was denied. Allow microphone access in your browser settings, then try again.");
+          } else if (error && error.name === "NotFoundError") {
+            showError("No microphone was found. Connect a microphone and try again.");
+          } else {
+            showError("The microphone could not be started. Please check your device and try again.");
+          }
+        }
+      };
+
+      buttons.start.addEventListener("click", startRecording);
+
+      buttons.pause.addEventListener("click", () => {
+        if (!mediaRecorder || mediaRecorder.state !== "recording") return;
+        mediaRecorder.pause();
+        elapsedBeforeResume += Date.now() - recordingStartedAt;
+        stopTimer();
+        timer.textContent = formatTime(elapsedBeforeResume);
+        setState("paused", "Recording paused");
+        setVisible(buttons.pause, false);
+        setVisible(buttons.resume, true);
+      });
+
+      buttons.resume.addEventListener("click", () => {
+        if (!mediaRecorder || mediaRecorder.state !== "paused") return;
+        mediaRecorder.resume();
+        recordingStartedAt = Date.now();
+        timerInterval = window.setInterval(updateTimer, 250);
+        setState("recording", "Recording");
+        setVisible(buttons.pause, true);
+        setVisible(buttons.resume, false);
+      });
+
+      buttons.stop.addEventListener("click", () => {
+        if (!mediaRecorder || mediaRecorder.state === "inactive") return;
+        if (mediaRecorder.state === "recording") {
+          elapsedBeforeResume += Date.now() - recordingStartedAt;
+        }
+        stopTimer();
+        timer.textContent = formatTime(elapsedBeforeResume);
+        mediaRecorder.stop();
+        setState("processing", "Preparing your recording");
+        setVisible(buttons.pause, false);
+        setVisible(buttons.resume, false);
+        setVisible(buttons.stop, false);
+      });
+
+      buttons.play.addEventListener("click", async () => {
+        try {
+          await audio.play();
+        } catch (error) {
+          showError("Playback could not start. Please use the audio player's controls or try again.");
+        }
+      });
+
+      buttons.pausePlayback.addEventListener("click", () => audio.pause());
+
+      audio.addEventListener("play", () => {
+        setVisible(buttons.play, false);
+        setVisible(buttons.pausePlayback, true);
+        setState("completed", "Playing your recording");
+      });
+
+      audio.addEventListener("pause", () => {
+        if (recordingBlob) {
+          setVisible(buttons.play, true);
+          setVisible(buttons.pausePlayback, false);
+          setState("completed", "Playback paused");
+        }
+      });
+
+      audio.addEventListener("ended", () => {
+        setVisible(buttons.play, true);
+        setVisible(buttons.pausePlayback, false);
+        setState("completed", "Recording ready");
+      });
+
+      buttons.remove.addEventListener("click", () => {
+        clearRecording();
+        setVisible(errorMessage, false);
+        setVisible(buttons.start, true);
+        setVisible(buttons.pause, false);
+        setVisible(buttons.resume, false);
+        setVisible(buttons.stop, false);
+        setState("idle", "Ready to record");
+      });
+
+      buttons.download.addEventListener("click", () => {
+        if (!recordingBlob) return;
+        const extension = recordingBlob.type.includes("ogg") ? "ogg"
+          : recordingBlob.type.includes("mp4") ? "m4a"
+            : recordingBlob.type.includes("webm") ? "webm" : "audio";
+        const downloadUrl = URL.createObjectURL(recordingBlob);
+        const link = document.createElement("a");
+        link.href = downloadUrl;
+        link.download = `mubtasim-fuad-voice-note.${extension}`;
+        document.body.appendChild(link);
+        link.click();
+        link.remove();
+        window.setTimeout(() => URL.revokeObjectURL(downloadUrl), 1000);
+      });
+
+      window.addEventListener("beforeunload", () => {
+        stopTimer();
+        releaseMicrophone();
+        if (recordingUrl) URL.revokeObjectURL(recordingUrl);
+      });
+    })();
+  </script>
+</body>
+</html>
